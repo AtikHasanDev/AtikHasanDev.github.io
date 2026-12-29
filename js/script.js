@@ -23,8 +23,10 @@
     document.addEventListener('click', function (e) { if (!nav.contains(e.target) && !button.contains(e.target)) closeMenu(); });
     var sections = Array.from(document.querySelectorAll('main > section[id]'));
     var links = Array.from(nav.querySelectorAll('a'));
+    var backToTop = document.querySelector('.back-to-top');
     var queued = false;
     function updateSection() {
+      if (backToTop) backToTop.hidden = window.scrollY < 320;
       var active = sections[0];
       sections.forEach(function (section) { if (section.getBoundingClientRect().top <= 150) active = section; });
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) active = sections[sections.length - 1];

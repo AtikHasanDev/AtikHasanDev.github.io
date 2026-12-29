@@ -21,3 +21,22 @@
 @media(min-width:701px){.featured-project .project-image-link{position:relative;height:auto;min-height:0}.featured-project img{position:absolute;inset:0;width:100%;height:100%}} @media(max-width:420px){.intro-text .heading-1{font-size:30px;line-height:36px}}
 
 .project-preview[src$="krishihaat.jpg"]{aspect-ratio:16/9;object-fit:cover;object-position:center 57%}
+.back-to-top:not([hidden]) {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: var(--paper);
+  background: var(--accent);
+  box-shadow: 0 4px 16px #10152d30;
+}
+.back-to-top:hover { opacity: 1; transform: translateY(-3px); }
+.back-to-top:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.site-footer:has(+ .back-to-top) { padding-right: 86px; }
+.menu-open .back-to-top { visibility: hidden; }
+@media print { .back-to-top { visibility: hidden; } }
