@@ -8,11 +8,11 @@ Run `node scripts/preview.cjs`, then open http://127.0.0.1:8000. No installation
 
 ## Content
 
-- `index.html`: introduction, four projects, guiding statement, background, skills, education, and contact.
+- `index.html`: introduction, five projects, guiding statement, background, skills, education, and contact.
 - `css/refresh.css`: shared responsive design, type styles, focus indicators, and reduced motion support.
 - `js/script.js`: mobile menu, keyboard handling, active navigation, and intersection based reveals.
-- `scripts/build-project-pages.cjs`: source for all four project detail pages. Run from the repository root after editing descriptions.
-- `projects/fixmate.html`: Assignment 9, with live, client repository, and server repository links.
+- `scripts/build-project-pages.cjs`: source for all five project detail pages. Run from the repository root after editing descriptions.
+- `projects/krishihaat.html` and `projects/fixmate.html`: marketplace and repair booking case studies.
 - `fonts/manrope-latin-variable.woff2`: locally served Manrope font; license in the same folder.
 - `privacy.html`, `terms.html`, `404.html`: supporting pages for static hosting.
 
@@ -28,4 +28,4 @@ Commit and push reviewed changes to the branch configured for GitHub Pages. Veri
 
 ## Resume
 
-The hero and contact section download `assets/Atik_Hasan_Resume.pdf`. This one page resume includes FixMate (Assignment 9) and StudioSpace, with clickable live, client, and server links. `assets/resume.html` is its accessible web view. The older Word asset is retained as an archive and is not linked by the updated site. Portfolio case studies show client repository links only, as required by the portfolio rubric.
+The hero and contact section download `assets/Atik_Hasan_Resume.pdf`. This one page resume includes KrishiHaat and FixMate, with clickable live, client, and server links. `assets/resume.html` is its accessible web view. The older Word asset is retained as an archive and is not linked by the updated site. Portfolio case studies show client repository links only, as required by the portfolio rubric.
